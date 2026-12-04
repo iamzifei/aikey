@@ -86,6 +86,7 @@ display_name() {
     aikey-flow)           echo "AI KEY·哪里会被划走" ;;
     aikey-cut)            echo "AI KEY·口播剪辑" ;;
     aikey-retro)          echo "AI KEY·发布后复盘" ;;
+    aikey-hotspot)        echo "AI KEY·热点三波" ;;
     aikey-post)           echo "AI KEY·公众号短文" ;;
     aikey-mvp)            echo "AI KEY·选题先试水" ;;
     aikey-resonate)       echo "AI KEY·戳不戳得中人" ;;

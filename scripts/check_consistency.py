@@ -30,7 +30,8 @@ from skillprefix import ALIASES, member
 # so a rename touches one line there instead of sixteen here.
 CONTENT_SUFFIXES = {"", "topic", "benchmark", "script", "title", "hook", "review",
                     "flow", "cut", "retro", "post", "mvp", "resonate",
-                    "concept", "skillify", "drama", "cover", "aivideo"}
+                    "concept", "skillify", "drama", "cover", "aivideo",
+                    "hotspot"}
 CONTENT = {member(s) for s in CONTENT_SUFFIXES}
 
 # Hosts and skill indexes truncate or drop long descriptions; three skills sat
